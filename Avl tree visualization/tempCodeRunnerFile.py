@@ -1,1 +1,1 @@
- IOE, Pulchowk Campus
+Institute of engineering, Pulchowk campus
